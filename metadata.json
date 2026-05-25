@@ -1,0 +1,6 @@
+{
+  "name": "心理諮商與AI情緒分析系統",
+  "description": "提供匿名心理諮詢、AI情緒分析與專業心理諮商師預約管理的一站式心靈支持平台。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
